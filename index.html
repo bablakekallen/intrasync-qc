@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IntraSync QC Hub - Unified Quality Control for Concrete Operations | IntraSync Industrial</title>
+    <meta name="description" content="Centralized quality control platform connecting readymix, aggregates, and batch plant operations. Real-time QC data sharing, automated compliance, and AI-powered quality insights across your entire concrete operation.">
+
+    <link rel="canonical" href="https://qc.intrasyncindustrial.com/">
+
+    <meta property="og:title" content="IntraSync QC Hub - Unified Quality Control">
+    <meta property="og:description" content="Connect quality control across all your concrete operations - readymix, aggregates, and batch plants.">
+    <meta property="og:image" content="https://intrasyncindustrial.com/images/logo.jpg">
+    <meta property="og:url" content="https://qc.intrasyncindustrial.com/">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IntraSync QC Hub - Unified Quality Control">
+    <meta name="twitter:description" content="Connect quality control across readymix, aggregates, and batch plant operations.">
+    <meta name="twitter:image" content="https://intrasyncindustrial.com/images/logo.jpg">
+
+    <meta name="keywords" content="concrete quality control, QC integration, readymix QC, aggregate testing, batch plant quality, concrete compliance, ASTM testing, concrete mix design, quality management system">
+    <meta name="author" content="IntraSync Industrial">
+    <meta name="robots" content="index, follow">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "IntraSync QC Hub",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Quality Control Software",
+      "operatingSystem": "Web, iOS, Android",
+      "description": "Unified quality control platform that connects readymix, aggregates, and batch plant operations for seamless data sharing and compliance management.",
+      "provider": {
+        "@type": "Organization",
+        "name": "IntraSync Industrial"
+      }
+    }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 50%, #6ee7b7 100%);
+        }
+        .feature-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px -12px rgba(16, 185, 129, 0.15);
+            border-color: #10b981;
+        }
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+        .flow-line {
+            background: linear-gradient(90deg, #f59e0b 0%, #10b981 50%, #06b6d4 100%);
+            height: 4px;
+            border-radius: 2px;
+        }
+        .integration-icon {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 12px;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-emerald-200">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center" aria-label="IntraSync QC Hub Home">
+                <img src="https://intrasyncindustrial.com/images/logo.jpg" alt="IntraSync Industrial Logo" class="h-12 mr-3" onerror="this.onerror=null;this.src='https://placehold.co/200x50/10b981/FFFFFF?text=QC+Hub';">
+                <span class="text-2xl font-bold gradient-text">QC Hub</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#integration" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">How It Works</a>
+                <a href="#products" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">Products</a>
+                <a href="#features" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">Features</a>
+                <a href="https://intrasyncindustrial.com" class="text-gray-600 hover:text-emerald-600 transition-colors font-medium">CastLogic ERP</a>
+                <a href="#contact" class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-semibold px-6 py-2.5 rounded-lg hover:from-emerald-600 hover:to-emerald-700 transition-all transform hover:scale-105 shadow-lg">Get Started</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg py-24 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <div class="inline-flex items-center bg-white/80 backdrop-blur px-4 py-2 rounded-full text-emerald-700 font-medium mb-8 shadow-lg">
+                    <i data-lucide="shield-check" class="w-5 h-5 mr-2"></i>
+                    Unified Quality Control Platform
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight">
+                    Connect Quality Control Across <span class="gradient-text">Your Entire Operation</span>
+                </h1>
+                <p class="mt-8 max-w-4xl mx-auto text-lg md:text-xl text-gray-700 leading-relaxed">
+                    IntraSync QC Hub bridges the gap between readymix production, aggregate sourcing, and batch plant operations. Share QC data seamlessly, automate compliance reporting, and ensure consistent quality from quarry to pour.
+                </p>
+                <div class="mt-12 flex flex-wrap justify-center items-center gap-4">
+                    <a href="#integration" class="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-bold px-10 py-5 rounded-lg text-lg hover:from-emerald-600 hover:to-emerald-700 transition-all transform hover:scale-105 shadow-xl">See How It Works</a>
+                    <a href="#products" class="bg-white text-emerald-600 font-bold px-10 py-5 rounded-lg text-lg hover:bg-emerald-50 transition-all transform hover:scale-105 border-2 border-emerald-300 shadow-xl">Explore Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Flow Section -->
+        <section id="integration" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Quality Data Flows Seamlessly</h2>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
+                        See how QC data moves between your aggregate operations, batch plants, and readymix deliveries—all in real-time
+                    </p>
+                </div>
+
+                <!-- Visual Flow Diagram -->
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <!-- AggLogic -->
+                        <div class="product-card bg-gradient-to-br from-orange-50 to-amber-50 p-8 rounded-2xl shadow-xl border-2 border-orange-200">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-12 h-12 bg-gradient-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center">
+                                    <i data-lucide="mountain" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-orange-700">AggLogic</h3>
+                            </div>
+                            <p class="text-gray-700 mb-4">Readymix & Aggregates Quality Control</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-orange-500"></i>
+                                    AI aggregate gradation analysis
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-orange-500"></i>
+                                    Drone quarry scanning & inventory
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-orange-500"></i>
+                                    Material certifications & testing
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-orange-500"></i>
+                                    Supplier quality tracking
+                                </li>
+                            </ul>
+                            <a href="https://agglogic.intrasyncindustrial.com" class="inline-flex items-center mt-6 text-orange-600 font-semibold hover:text-orange-700">
+                                Visit AggLogic <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                            </a>
+                        </div>
+
+                        <!-- QC Hub Center -->
+                        <div class="relative">
+                            <div class="bg-gradient-to-br from-emerald-500 to-emerald-600 p-8 rounded-2xl shadow-2xl text-white text-center">
+                                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                                    <i data-lucide="shield-check" class="w-10 h-10 text-white"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold mb-4">QC Hub</h3>
+                                <p class="text-emerald-100 mb-6">Central quality control intelligence that connects all your operations</p>
+                                <div class="space-y-3 text-left text-sm">
+                                    <div class="bg-white/10 rounded-lg p-3">
+                                        <strong>Real-Time Data Sync</strong>
+                                        <p class="text-emerald-100 text-xs mt-1">Instant QC updates across all systems</p>
+                                    </div>
+                                    <div class="bg-white/10 rounded-lg p-3">
+                                        <strong>Unified Compliance</strong>
+                                        <p class="text-emerald-100 text-xs mt-1">Single source of truth for audits</p>
+                                    </div>
+                                    <div class="bg-white/10 rounded-lg p-3">
+                                        <strong>AI-Powered Insights</strong>
+                                        <p class="text-emerald-100 text-xs mt-1">Predictive quality alerts</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Connection Arrows -->
+                            <div class="hidden md:block absolute top-1/2 -left-8 transform -translate-y-1/2">
+                                <i data-lucide="arrow-right" class="w-8 h-8 text-emerald-400"></i>
+                            </div>
+                            <div class="hidden md:block absolute top-1/2 -right-8 transform -translate-y-1/2">
+                                <i data-lucide="arrow-right" class="w-8 h-8 text-emerald-400"></i>
+                            </div>
+                        </div>
+
+                        <!-- BatchLogic -->
+                        <div class="product-card bg-gradient-to-br from-cyan-50 to-blue-50 p-8 rounded-2xl shadow-xl border-2 border-cyan-200">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-xl flex items-center justify-center">
+                                    <i data-lucide="factory" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold text-cyan-700">BatchLogic</h3>
+                            </div>
+                            <p class="text-gray-700 mb-4">Batch Plant Control & Automation</p>
+                            <ul class="space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-cyan-500"></i>
+                                    99.9% batch accuracy monitoring
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-cyan-500"></i>
+                                    Real-time moisture compensation
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-cyan-500"></i>
+                                    Automated mix validation
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i data-lucide="check" class="w-4 h-4 text-cyan-500"></i>
+                                    Temperature & slump tracking
+                                </li>
+                            </ul>
+                            <a href="https://batchlogic.intrasyncindustrial.com" class="inline-flex items-center mt-6 text-cyan-600 font-semibold hover:text-cyan-700">
+                                Visit BatchLogic <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Flow Description -->
+                    <div class="mt-16 bg-gray-50 rounded-2xl p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">How QC Data Integrates</h3>
+                        <div class="grid md:grid-cols-4 gap-6">
+                            <div class="text-center">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-orange-600 font-bold text-lg">1</span>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Material Testing</h4>
+                                <p class="text-sm text-gray-600">AggLogic captures aggregate gradation, moisture, and quality data at the source</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-emerald-600 font-bold text-lg">2</span>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Data Sync</h4>
+                                <p class="text-sm text-gray-600">QC Hub receives and validates data, flags anomalies, updates compliance records</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-cyan-600 font-bold text-lg">3</span>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Batch Optimization</h4>
+                                <p class="text-sm text-gray-600">BatchLogic uses real material data to auto-adjust mix designs and water ratios</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-purple-600 font-bold text-lg">4</span>
+                                </div>
+                                <h4 class="font-semibold text-gray-900 mb-2">Full Traceability</h4>
+                                <p class="text-sm text-gray-600">Complete audit trail from quarry to pour for every load delivered</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="py-24 bg-gradient-to-br from-gray-50 to-emerald-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Choose Your Starting Point</h2>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
+                        Each product works standalone or integrates seamlessly through the QC Hub
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- AggLogic Card -->
+                    <article class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow">
+                        <div class="h-3 bg-gradient-to-r from-orange-400 to-orange-600"></div>
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center">
+                                    <i data-lucide="mountain" class="w-7 h-7 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-gray-900">AggLogic</h3>
+                                    <p class="text-orange-600 font-medium">Readymix & Aggregates</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-6">AI-powered quality control for aggregate sourcing, testing, and readymix operations. Includes drone scanning and photographic analysis.</p>
+                            <div class="space-y-3 mb-8">
+                                <h4 class="font-semibold text-gray-900">QC Features:</h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-orange-500 mt-0.5"></i>
+                                        Instant AI gradation analysis from photos
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-orange-500 mt-0.5"></i>
+                                        Automated ASTM compliance testing
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-orange-500 mt-0.5"></i>
+                                        Supplier scorecards & certifications
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-orange-500 mt-0.5"></i>
+                                        Material lot traceability
+                                    </li>
+                                </ul>
+                            </div>
+                            <a href="https://agglogic.intrasyncindustrial.com" class="block w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white text-center font-bold py-4 rounded-lg hover:from-orange-600 hover:to-orange-700 transition-all">
+                                Explore AggLogic
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- QC Hub Card (Center) -->
+                    <article class="bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-2xl shadow-xl overflow-hidden text-white transform scale-105">
+                        <div class="h-3 bg-gradient-to-r from-emerald-300 to-emerald-400"></div>
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-14 h-14 bg-white/20 rounded-xl flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="w-7 h-7 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold">QC Hub</h3>
+                                    <p class="text-emerald-100 font-medium">Integration Layer</p>
+                                </div>
+                            </div>
+                            <p class="text-emerald-50 mb-6">The intelligence layer that connects all your quality control data. Included free with any IntraSync product.</p>
+                            <div class="space-y-3 mb-8">
+                                <h4 class="font-semibold">Integration Features:</h4>
+                                <ul class="space-y-2 text-sm text-emerald-50">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-200 mt-0.5"></i>
+                                        Real-time data synchronization
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-200 mt-0.5"></i>
+                                        Cross-product quality dashboards
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-200 mt-0.5"></i>
+                                        Unified compliance reporting
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-200 mt-0.5"></i>
+                                        AI anomaly detection
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="bg-white/20 rounded-lg p-4 text-center">
+                                <p class="text-sm font-medium">Included FREE with AggLogic or BatchLogic</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- BatchLogic Card -->
+                    <article class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow">
+                        <div class="h-3 bg-gradient-to-r from-cyan-400 to-cyan-600"></div>
+                        <div class="p-8">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-xl flex items-center justify-center">
+                                    <i data-lucide="factory" class="w-7 h-7 text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-gray-900">BatchLogic</h3>
+                                    <p class="text-cyan-600 font-medium">Batch Plant Control</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-6">State-of-the-art batch plant control with proprietary sensors and AI automation. 99.9% batch accuracy guaranteed.</p>
+                            <div class="space-y-3 mb-8">
+                                <h4 class="font-semibold text-gray-900">QC Features:</h4>
+                                <ul class="space-y-2 text-sm text-gray-600">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-cyan-500 mt-0.5"></i>
+                                        Real-time batch accuracy monitoring
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-cyan-500 mt-0.5"></i>
+                                        Auto moisture compensation
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-cyan-500 mt-0.5"></i>
+                                        Mix design validation
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-cyan-500 mt-0.5"></i>
+                                        Temperature & slump logging
+                                    </li>
+                                </ul>
+                            </div>
+                            <a href="https://batchlogic.intrasyncindustrial.com" class="block w-full bg-gradient-to-r from-cyan-500 to-cyan-600 text-white text-center font-bold py-4 rounded-lg hover:from-cyan-600 hover:to-cyan-700 transition-all">
+                                Explore BatchLogic
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">QC Integration Features</h2>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
+                        Powerful quality control capabilities that work across your entire operation
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="refresh-cw" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Real-Time Sync</h3>
+                        <p class="text-gray-600">QC data from aggregates instantly updates batch plant parameters. No manual entry, no delays, no errors.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="file-check" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Unified Compliance</h3>
+                        <p class="text-gray-600">Single source of truth for all QC documentation. ASTM, DOT, and project-specific requirements in one place.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="git-branch" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Full Traceability</h3>
+                        <p class="text-gray-600">Track any load back to its source materials, test results, and batch parameters. Complete audit trail.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="bell-ring" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Predictive Alerts</h3>
+                        <p class="text-gray-600">AI analyzes patterns across systems to predict quality issues before they happen. Prevent rather than react.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="bar-chart-3" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Cross-Product Analytics</h3>
+                        <p class="text-gray-600">See correlations between aggregate quality, batch accuracy, and delivered concrete performance.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="integration-icon w-14 h-14 flex items-center justify-center mb-6">
+                            <i data-lucide="users" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Role-Based Access</h3>
+                        <p class="text-gray-600">QC managers see everything. Plant operators see what they need. Customers see their project data.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases Section -->
+        <section class="py-24 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Real-World Integration Scenarios</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">See how different concrete operations leverage the QC Hub</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="building-2" class="w-10 h-10 text-emerald-600"></i>
+                            <h3 class="text-xl font-bold text-gray-900">Vertically Integrated Producer</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Own your quarry, batch plants, and readymix fleet? QC Hub connects the entire chain:</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Quarry gradation data feeds mix design adjustments
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Batch accuracy data improves aggregate blending
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Delivery feedback closes the quality loop
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="truck" class="w-10 h-10 text-emerald-600"></i>
+                            <h3 class="text-xl font-bold text-gray-900">Multi-Source Readymix</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Buy aggregates from multiple suppliers? QC Hub normalizes and validates:</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Compare supplier quality scores side-by-side
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Auto-adjust batch recipes per supplier material
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Document all incoming material certifications
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="factory" class="w-10 h-10 text-emerald-600"></i>
+                            <h3 class="text-xl font-bold text-gray-900">Multi-Plant Operations</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Running multiple batch plants? QC Hub provides enterprise visibility:</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Standardize QC procedures across all locations
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Compare plant performance metrics
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Share best practices and mix designs
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="hard-hat" class="w-10 h-10 text-emerald-600"></i>
+                            <h3 class="text-xl font-bold text-gray-900">DOT/Public Works Projects</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Stringent compliance requirements? QC Hub automates documentation:</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Auto-generate submittal packages
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Real-time inspector access to test data
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                                Complete audit trail for every load
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 bg-gradient-to-r from-emerald-600 to-emerald-700 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-extrabold mb-6">Connect Your Quality Control Today</h2>
+                <p class="text-xl text-emerald-100 max-w-2xl mx-auto mb-10">
+                    Start with AggLogic or BatchLogic and get QC Hub integration included free. See how unified quality control transforms your operation.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="https://agglogic.intrasyncindustrial.com#contact" class="bg-orange-500 text-white font-bold px-8 py-4 rounded-lg hover:bg-orange-600 transition-all shadow-lg">
+                        Start with AggLogic
+                    </a>
+                    <a href="https://batchlogic.intrasyncindustrial.com#contact" class="bg-cyan-500 text-white font-bold px-8 py-4 rounded-lg hover:bg-cyan-600 transition-all shadow-lg">
+                        Start with BatchLogic
+                    </a>
+                    <a href="https://intrasyncindustrial.com" class="bg-white text-emerald-600 font-bold px-8 py-4 rounded-lg hover:bg-gray-100 transition-all shadow-lg">
+                        See Full Platform
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Questions About Integration?</h2>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
+                        Our team can show you exactly how QC Hub will connect your specific operations
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-16 max-w-6xl mx-auto items-start">
+                    <div class="bg-gradient-to-br from-gray-50 to-emerald-50 p-8 md:p-10 rounded-lg shadow-2xl border border-emerald-200">
+                        <h3 class="text-2xl font-bold mb-6">Request Integration Demo</h3>
+                        <form action="https://formspree.io/f/meoknpor" method="POST" class="space-y-6">
+                            <input type="hidden" name="product" value="QC Hub Integration">
+                            <div><label for="name" class="block text-sm font-medium text-gray-700">Full Name</label><input type="text" name="name" id="name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 border focus:border-emerald-500 focus:ring-emerald-500"></div>
+                            <div><label for="email" class="block text-sm font-medium text-gray-700">Work Email</label><input type="email" name="email" id="email" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 border focus:border-emerald-500 focus:ring-emerald-500"></div>
+                            <div><label for="company" class="block text-sm font-medium text-gray-700">Company Name</label><input type="text" name="company" id="company" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 border focus:border-emerald-500 focus:ring-emerald-500"></div>
+                            <div><label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label><input type="tel" name="phone" id="phone" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 border focus:border-emerald-500 focus:ring-emerald-500"></div>
+                            <div><label for="message" class="block text-sm font-medium text-gray-700">Describe Your Operation</label><textarea id="message" name="message" rows="4" placeholder="Tell us about your current setup - aggregate sources, batch plants, QC processes..." class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 border focus:border-emerald-500 focus:ring-emerald-500"></textarea></div>
+                            <div><button type="submit" class="w-full justify-center rounded-md border border-transparent bg-gradient-to-r from-emerald-500 to-emerald-600 py-4 px-4 text-base font-bold text-white shadow-lg hover:from-emerald-600 hover:to-emerald-700 transition-all">Schedule Demo</button></div>
+                        </form>
+                    </div>
+                    <div class="pt-8 space-y-10">
+                        <div class="flex items-start">
+                            <i data-lucide="mail" class="w-8 h-8 text-emerald-600 mr-6 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="text-lg font-semibold">Email Us</h4>
+                                <p class="text-gray-600 leading-relaxed">Get answers about integration options.</p>
+                                <a href="mailto:info@intrasyncindustrial.com" class="text-emerald-600 font-semibold hover:underline">info@intrasyncindustrial.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="phone" class="w-8 h-8 text-emerald-600 mr-6 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="text-lg font-semibold">Call Us</h4>
+                                <p class="text-gray-600 leading-relaxed">Speak with a solutions architect.</p>
+                                <a href="tel:+17075643666" class="text-emerald-600 font-semibold hover:underline">(707) 564-3666</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="map-pin" class="w-8 h-8 text-emerald-600 mr-6 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <h4 class="text-lg font-semibold">Visit Us</h4>
+                                <address class="text-gray-600 leading-relaxed not-italic">
+                                    1401 21st Street Suite R,<br>
+                                    Sacramento, CA 95811
+                                </address>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="https://intrasyncindustrial.com/images/logo.jpg" alt="IntraSync Industrial Logo" class="h-10 mr-3" onerror="this.onerror=null;this.src='https://placehold.co/160x40/FFFFFF/000000?text=IntraSync';">
+                        <span class="text-xl font-bold gradient-text">QC Hub</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">Unified quality control for the concrete industry.</p>
+                     <address class="mt-4 text-gray-400 not-italic">
+                        <p>1401 21st Street Suite R<br>Sacramento, CA 95811</p>
+                        <p class="mt-2"><a href="tel:+17075643666" class="hover:text-white">(707) 564-3666</a></p>
+                    </address>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wider uppercase text-gray-400">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://agglogic.intrasyncindustrial.com" class="text-gray-300 hover:text-white">AggLogic</a></li>
+                        <li><a href="https://batchlogic.intrasyncindustrial.com" class="text-gray-300 hover:text-white">BatchLogic</a></li>
+                        <li><a href="https://intrasyncindustrial.com" class="text-gray-300 hover:text-white">CastLogic ERP</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wider uppercase text-gray-400">Resources</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#integration" class="text-gray-300 hover:text-white">How It Works</a></li>
+                        <li><a href="#features" class="text-gray-300 hover:text-white">Features</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wider uppercase text-gray-400">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="https://intrasyncindustrial.com/privacy.html" class="text-gray-300 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="https://intrasyncindustrial.com/terms.html" class="text-gray-300 hover:text-white">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 IntraSync Industrial. All rights reserved.</p>
+                <p class="mt-2 text-sm">Part of the IntraSync platform family</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
